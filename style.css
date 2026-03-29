@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.calendar-container {
+    width: 350px;
+    text-align: center;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.calendar-header button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+table.calendar {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table.calendar th, table.calendar td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    height: 50px;
+    text-align: center;
+}
+
+table.calendar td.today {
+    background-color: #87CEFA;
+}
